@@ -1,0 +1,14 @@
+{
+  "appId": "com.keji.crm",
+  "appName": "客记",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "ios": {
+    "contentInset": "automatic"
+  }
+}

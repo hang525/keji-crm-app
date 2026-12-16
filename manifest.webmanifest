@@ -1,0 +1,46 @@
+{
+  "id": "./",
+  "name": "客记 · 客户跟进助手",
+  "short_name": "客记",
+  "description": "为手机而生的客户跟进助手：记录客户联系方式、需求、沟通情况、跟进次数、来源账号、待办事件与定时提醒，支持按来源账号调出客户、自动查找、客户来源统计和可选的加密云同步。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#f5f2eb",
+  "theme_color": "#1b2947",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "新增客户",
+      "short_name": "新增客户",
+      "description": "快速记录一位新客户",
+      "url": "./index.html?action=add-customer",
+      "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "新建待办",
+      "short_name": "新建待办",
+      "description": "快速记录一件待办事件",
+      "url": "./index.html?action=add-task",
+      "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+    }
+  ]
+}
